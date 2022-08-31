@@ -7,4 +7,4 @@ In XyCraft Core, there are a few functional block tags that you can apply to you
 
 
 
-NOTE: In v0.5.2 and earlier, the tags are incorrect and should be `xycraft:` not `xycraft_core:` My apologies for this inconvenience.
+NOTE: In v0.5.2 and earlier, the tags are incorrect and should be `xycraft:` not `xycraft_core:` My apologies for this inconvenience. To alleviate migration issues (if somehow you already added support...) simply add the other tag for a period of time, then remove after some number of versions. Won't fix the core issue, but will be setup to run without hiccup :) [All tag prefixes changed in v0.5.3 to `xycraft:`]
