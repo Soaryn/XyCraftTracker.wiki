@@ -3,7 +3,7 @@
 In XyCraft Core, there are a few functional block tags that you can apply to your blocks.
 
 ## Bubble Columns
-`xycraft:bubble_column_up` & `xycraft:bubble_column_down` allow you to add a block that behaves like magma blocks or soulsand blocks underwater without having to and manually recreate all of the logic that is hardcoded into Minecraft. You will still need to call the update methods currently when you place the block to signal to the water above the block to turn into a BubbleColumn (see MagmaBlock.java).
+`xycraft:bubble_column_up` & `xycraft:bubble_column_down` allow you to add a block that behaves like magma blocks or soulsand blocks underwater without having to and manually recreate all of the logic that is hardcoded into Minecraft. You will still need to call the update methods currently when you place the block to signal to the water above the block to turn into a BubbleColumn (see MagmaBlock.java). You might be thinking, "what if I add both?": The bubble column would drag downwards.
 
 
 
