@@ -131,9 +131,10 @@ public record IdVolume(long id) implements IVolume {
     }
 }
 ```
-
 While it is not strictly required to have a `toString()` it is exceptionally helpful during debugging to print out what
 is best suited for your understanding. For instance, `BlockPos` is easier to read at times than the `long` id.
+> [!NOTE]  
+> The above example uses a `record` for the class, but if you have a volume that has *mutable data*, you will need to handle that appropriately. Volumes are mutable, but you should always keep the identifier constant.
 
 ## The Registry
 
@@ -233,3 +234,4 @@ one of the main things we should do with it, is send packet to the clients for w
         lookup.broadcastRemoval(level, volume);
 ```
 
+Something that is worth mentioning is that a volume's dimensions are constant. Meaning that if you want to have a field expand or shrink, depending on the size you may be better off making the cuboid the "max" size of this expansion and having logic check once you do the short circuit lookup above. If the ranges are large enough and the expansion isn't frequent, then there isn't really much wrong with removing the volume and placing a new one with new bounds. This is something to be investigated later, but for now none of the use cases required the field to actively change size.
