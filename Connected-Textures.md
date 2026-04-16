@@ -1,6 +1,9 @@
 # Summary
 If you would like to make a connected texture when XyCraft is installed you have a few options. The simplest is making `XyCraft Core` a dependency and then not worry about the code at all and merely worry about the resource packs. 
 
+> [!CAUTION]
+> This document references how to make a connected texture pre 26.1; Documentation is coming for `ConText Matters`
+
 # Model Json
 This is an example of what the glass block model json file in `XyCraft Override` looks like
 
