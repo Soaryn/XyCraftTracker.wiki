@@ -7,16 +7,26 @@ There are also a couple utilities that were in `XyCraft` (such as the `NetworkHa
 
 ## Pulling `Volumetrics` into your dev environment
 
+`build.gradle`
 ```gradle
 repositories {
    mavenCentral()
 }
 
-
-// It is recommended to put `volumetrics_version` in your gradle.properties file with the version you are targeting.
+// It is recommended to put `volumetrics_version` in your gradle/libs.versions.toml file as seen below with the version you are targeting.
+// This will help keep your dependencies clean.
 dependencies {
-    implementation "tv.soaryn:volumetrics:${volumetrics_version}"
+    implementation libs.volumetrics
 }
+```
+
+`gradle/libs.versions.toml` (You may need to create this file in the gradle folder)
+```toml
+[versions]
+volumetrics = { strictly = "[1.0.16,)", prefer = "1.0.16" }
+
+[libraries]
+volumetrics = { group = "tv.soaryn", name = "volumetrics", version.ref = "volumetrics" }
 ```
 
 ## Using `Volumetrics` in production
