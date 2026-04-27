@@ -2,7 +2,7 @@
 If you would like to make a connected texture when ConText Matters is installed you have a few options. The simplest is making `ConText Matters` a dependency and then not worry about the code at all and merely worry about the resource packs. However, making it a soft dependency (where if it isn't installed the mod can still function is understandable and a recommended approach).
 
 > [!WARNING]
-> This document references how to make a connected texture 26.1 and on; Older documentation for 21.1 is still viewable, but not recommended as it has been changed substantially.
+> This document references how to make a connected texture 26.1 and on; Older documentation may not necessarily be viewable depending on GitHub's wiki history referencing.
 
 
 ## BlockState Json
